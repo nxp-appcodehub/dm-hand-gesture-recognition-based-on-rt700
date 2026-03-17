@@ -1,0 +1,22 @@
+NXP Software Content Register
+
+Package:                   dm-hand-gesture-recognition-based-on-rt700
+
+Version:                   1.0
+Outgoing License:          LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025 
+License File:              LICENSE.txt
+Description and comments:  This example demonstrates hand gesture recognition based on MIMXRT700-EVK(i.MX-RT700)
+Release Location:          https://github.com/nxp-appcodehub/dm-hand-gesture-recognition-based-on-rt700
+Origin:                    NXP (BSD-3-Clause)
+                           Neutron Driver 25.09 (LA_OPT_NXP_Software_License Clause 2.3) - https://github.com/nxp-mcuxpresso/mcuxsdk-middleware-tensorflow/tree/main/third-party/neutron
+                           ARM CMSIS v6.1.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS_5/releases/tag/6.1.0
+	                       CMSIS-NN library v6.0.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS-NN
+                           tflite-micro 24-08-07 (Apache-2.0) - https://github.com/tensorflow/tflite-micro
+                           google/ruy NA (Apache-2.0) - https://github.com/google/ruy
+                           Kiss FFT 1.3.0  (BSD-3-Clause) - https://github.com/mborgerding/kissfft
+                           FlatBuffers 23.5.26 (Apache-2.0) - https://github.com/google/flatbuffers
+                           gemmlowp NA (Apache-2.0) - https://github.com/google/gemmlowp
+                           FF2D NA (Public Domain) - http://www.kurims.kyoto-u.ac.jp/~ooura/fft.html
+		   	               mcufont NA (MIT) - https://github.com/mcufont/mcufont
+                           vglite 4.0.90 (MIT) - https://github.com/nxp-mcuxpresso/gpu-vglite
+                           hand detection and tracking model(Apache-2.0) - https://github.com/PINTO0309/PINTO_model_zoo/tree/main/033_Hand_Detection_and_Tracking 
